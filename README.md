@@ -14,6 +14,7 @@ Official technical datasheets (PDF) for analog photographic films and papers.
 
 ### Color Reversal (E-6)
 - `ektachrome_e100_e4000.pdf` — Kodak Professional Ektachrome E100 (E-4000)
+- `ektachrome_e100vs_e163.pdf` — Kodak Professional Ektachrome E100VS (E-163, September 2005)
 
 ### Motion Picture (ECN-2 / B&W / Print)
 - `vision3_50d_5203.pdf` — Kodak Vision3 50D 5203
