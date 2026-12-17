@@ -12,9 +12,10 @@ Official technical datasheets (PDF) for analog photographic films and papers.
 - `portra800_e4040.pdf` — Kodak Professional Portra 800 (E-4040, January 2025)
 - `ultramax400_e7023.pdf` — Kodak UltraMax 400 (E-7023)
 
-### Color Reversal (E-6)
+### Color Reversal (E-6 / K-14)
 - `ektachrome_e100_e4000.pdf` — Kodak Professional Ektachrome E100 (E-4000)
 - `ektachrome_e100vs_e163.pdf` — Kodak Professional Ektachrome E100VS (E-163, September 2005)
+- `kodachrome64_e55.pdf` — Kodak Kodachrome 25, 64, and 200 Professional Film (E-55, June 2009)
 
 ### Motion Picture (ECN-2 / B&W / Print)
 - `vision3_50d_5203.pdf` — Kodak Vision3 50D 5203 (H-1-5203, March 2026)
